@@ -1,0 +1,19 @@
+programa {
+  funcao inicio() {
+    inteiro numeros[2][2]
+    inteiro linha = 0, coluna = 0
+    inteiro soma[2]
+    para(linha = 0; linha < 2; linha ++){
+      para (coluna = 0; coluna < 2; coluna ++){
+        escreva("\nDigite um valor: ")
+        leia(numeros[linha][coluna])
+        soma[linha] = soma[linha] * numeros[linha][coluna]
+
+      }
+    }
+    para(inteiro i = 0; i < 2; i++){
+  escreva("Vetor: ", soma[i])
+  }
+  }
+  
+}
